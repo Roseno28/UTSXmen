@@ -1,0 +1,116 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #0b0b0b;
+    color: #f2f2f2;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    display: flex;
+    max-width: 1000px;
+    width: 100%;
+    background: rgba(8, 5, 45, 0.9);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 0 25px rgba(105, 102, 255, 0.25);
+}
+
+.xmen-side {
+    flex: 1;
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+    url('https://wallpapercave.com/wp/wp4910425.jpg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+    text-align: center;
+}
+
+.xmen-side h1 {
+    color: #6966ff;
+    margin-bottom: 20px;
+}
+
+.form-side {
+    flex: 1;
+    padding: 40px;
+}
+
+.form-title {
+    margin-bottom: 30px;
+    color: #ffffff;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    background: #02001a;
+    border: 1px solid #6966ff;
+    border-radius: 8px;
+    color: #fff;
+}
+
+.package-options {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.package-option {
+    background: #02001a;
+    padding: 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    border: 2px solid transparent;
+}
+
+.package-option.selected {
+    border-color: #6966ff;
+}
+
+.package-name {
+    font-weight: 600;
+    color: #6966ff;
+}
+
+.summary {
+    margin-top: 20px;
+}
+
+.summary-total {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.submit-btn {
+    width: 100%;
+    margin-top: 25px;
+    padding: 14px;
+    background: #6966ff;
+    border: none;
+    color: #fff;
+    font-weight: bold;
+    border-radius: 50px;
+    cursor: pointer;
+}

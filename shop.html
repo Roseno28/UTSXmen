@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>X-Men Shop | Mutant Gear & Collectibles</title>
+    <link rel="icon" href="favicon.png" type="png">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="shop.css">
+</head>
+
+<body>
+    <header>
+        <h1>X-Men Shop</h1>
+        <p>Mutant gear, collectibles, and essentials—straight from Xavier’s School.</p>
+    </header>
+
+    <nav>
+        <div class="navwrap">
+            <a class="brand" href="index.html"><span class="dot"></span> X-Men Fan Site</a>
+            <ul class="navlinks">
+                <li><a href="index.html">Menu</a></li>
+                <li><a href="article1.html">Article</a></li>
+                <li><a class="active" href="shop.html">Shop</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="wrap">
+        
+        <div class="page">
+            <main class="main">
+<div class="toolbar">
+            <div class="search">
+                <span style="color:var(--muted);font-weight:700;font-size:13px;">Search</span>
+                <input id="searchInput" type="text" placeholder="Cari item: Wolverine, Magneto, Xavier, Storm..." />
+        </div>
+
+        <section class="grid" id="productGrid">
+            <!-- 1 -->
+            <article class="card" data-name="wolverine claw keychain">
+                <img src="https://upload.wikimedia.org/wikipedia/en/3/3e/Wolverine_%28Marvel_Character%29.png" alt="Wolverine">
+                <div class="content">
+                    <h3>Wolverine Claw Keychain</h3>
+                    <p>Gantungan kunci stainless dengan detail “adamantium claw” untuk fans Logan.</p>
+                    <div class="row">
+                        <div class="price">Rp 49.000</div>
+                        <button onclick="buyItem('Wolverine Claw Keychain')">Buy</button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 2 -->
+            <article class="card" data-name="xavier school hoodie">
+                <img src="https://images.unsplash.com/photo-1520975693411-6e1d7a3d9ad8?auto=format&fit=crop&w=1200&q=60" alt="Hoodie">
+                <div class="content">
+                    <h3>Xavier School Hoodie</h3>
+                    <p>Hoodie nyaman dengan logo sekolah Xavier—minimalis, cocok untuk daily wear.</p>
+                    <div class="row">
+                        <div class="price">Rp 189.000</div>
+                        <button onclick="buyItem('Xavier School Hoodie')">Buy</button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 3 -->
+            <article class="card" data-name="magneto helmet replica">
+                <img src="https://upload.wikimedia.org/wikipedia/en/1/1e/Magneto_%28Marvel_Comics_character%29.jpg" alt="Magneto">
+                <div class="content">
+                    <h3>Magneto Helmet (Replica)</h3>
+                    <p>Replika helm Magneto untuk koleksi cosplay atau dekorasi meja.</p>
+                    <div class="row">
+                        <div class="price">Rp 279.000</div>
+                        <button onclick="buyItem('Magneto Helmet (Replica)')">Buy</button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 4 -->
+            <article class="card" data-name="storm lightning poster">
+                <img src="https://upload.wikimedia.org/wikipedia/en/9/9e/Storm_%28Ororo_Munroe%29.png" alt="Storm">
+                <div class="content">
+                    <h3>Storm Lightning Poster</h3>
+                    <p>Poster glossy bertema badai—ikonik untuk mempercantik dinding kamar.</p>
+                    <div class="row">
+                        <div class="price">Rp 59.000</div>
+                        <button onclick="buyItem('Storm Lightning Poster')">Buy</button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 5 -->
+            <article class="card" data-name="cyclops visor sunglasses">
+                <img src="https://upload.wikimedia.org/wikipedia/en/7/7f/Cyclops_%28Scott_Summers%29.png" alt="Cyclops">
+                <div class="content">
+                    <h3>Cyclops Visor Sunglasses</h3>
+                    <p>Kacamata “visor look” ala Scott Summers—style unik tanpa laser, tentu saja.</p>
+                    <div class="row">
+                        <div class="price">Rp 99.000</div>
+                        <button onclick="buyItem('Cyclops Visor Sunglasses')">Buy</button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 6 -->
+            <article class="card" data-name="x-men comic starter pack">
+                <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=1200&q=60" alt="Comic">
+                <div class="content">
+                    <h3>X-Men Comic Starter Pack</h3>
+                    <p>Paket komik pemula untuk memahami konflik mutan: Xavier vs Magneto.</p>
+                    <div class="row">
+                        <div class="price">Rp 129.000</div>
+                        <button onclick="buyItem('X-Men Comic Starter Pack')">Buy</button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 7 -->
+            <article class="card" data-name="jean grey phoenix pin">
+                <img src="https://upload.wikimedia.org/wikipedia/en/7/7d/Jean_Grey.png" alt="Jean Grey">
+                <div class="content">
+                    <h3>Jean Grey “Phoenix” Pin</h3>
+                    <p>Pin enamel kecil tapi elegan, cocok untuk tas, topi, atau lanyard.</p>
+                    <div class="row">
+                        <div class="price">Rp 39.000</div>
+                        <button onclick="buyItem('Jean Grey Phoenix Pin')">Buy</button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 8 -->
+            <article class="card" data-name="x-men sticker bundle">
+                <img src="https://images.unsplash.com/photo-1613376023733-0a73315d8556?auto=format&fit=crop&w=1200&q=60" alt="Stickers">
+                <div class="content">
+                    <h3>X-Men Sticker Bundle</h3>
+                    <p>Paket stiker tahan air (laptop, botol minum, binder tugas) bertema mutan.</p>
+                    <div class="row">
+                        <div class="price">Rp 25.000</div>
+                        <button onclick="buyItem('X-Men Sticker Bundle')">Buy</button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 9 -->
+            <article class="card" data-name="professor x desk figure">
+                <img src="https://upload.wikimedia.org/wikipedia/en/5/5d/Professor_Charles_Xavier.png" alt="Professor X">
+                <div class="content">
+                    <h3>Professor X Desk Figure</h3>
+                    <p>Mini figure untuk meja belajar—pengingat untuk “think before you act”.</p>
+                    <div class="row">
+                        <div class="price">Rp 149.000</div>
+                        <button onclick="buyItem('Professor X Desk Figure')">Buy</button>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+            </main>
+
+            <aside class="sidebar">
+                <div class="panel">
+                    <div class="badge">Xavier’s Desk</div>
+                    <h2 style="margin-top:10px;">Side Bar</h2>
+                    <p>Ringkasan cepat, jam real‑time, dan referensi bacaan resmi tentang X‑Men agar halaman shop tetap informatif.</p>
+
+                    <div class="clock-wrap" aria-label="Jam real-time">
+                        <div>
+                            <div id="clock">00:00:00</div>
+                            <div id="clockDate">—</div>
+                        </div>
+                        <div class="badge" title="Zona waktu">WIB</div>
+                    </div>
+                </div>
+
+                <div class="panel">
+                    <h2>Artikel X‑Men</h2>
+                    <p style="margin-bottom:10px;">Berikut beberapa halaman referensi terpercaya untuk membaca lore X‑Men.</p>
+                    <ul class="sidebar-list">
+                        <li><a href="https://www.marvel.com/teams-and-groups/x-men" target="_blank" rel="noopener">Marvel: X‑Men <span>Official</span></a></li>
+                        <li><a href="https://en.wikipedia.org/wiki/X-Men" target="_blank" rel="noopener">Wikipedia: X‑Men <span>Overview</span></a></li>
+                        <li><a href="https://www.britannica.com/topic/X-Men" target="_blank" rel="noopener">Britannica: X‑Men <span>History</span></a></li>
+                        <li><a href="https://www.marvel.com/characters/wolverine-logan" target="_blank" rel="noopener">Marvel: Wolverine <span>Profile</span></a></li>
+                    </ul>
+                </div>
+            </aside>
+        </div>
+</div>
+
+    <footer>
+        <p>&copy; 2026 X‑Men Fan Site | Shop Theme (palette mengikuti article1.html)</p>
+    </footer>
+
+    <script src="javashop.js"></script>
+
+    <script>
+        // Real-time clock (WIB)
+        function pad(n){ return String(n).padStart(2,'0'); }
+
+        function updateClock(){
+            const now = new Date();
+            const timeStr = pad(now.getHours()) + ':' + pad(now.getMinutes()) + ':' + pad(now.getSeconds());
+            const dateStr = now.toLocaleDateString('id-ID', { weekday:'long', year:'numeric', month:'long', day:'numeric' });
+            const elClock = document.getElementById('clock');
+            const elDate  = document.getElementById('clockDate');
+            if(elClock) elClock.textContent = timeStr;
+            if(elDate)  elDate.textContent = dateStr;
+        }
+        updateClock();
+        setInterval(updateClock, 1000);
+    </script>
+</body>
+</html>
